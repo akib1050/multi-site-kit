@@ -1,0 +1,15 @@
+{
+  "name": "multi-site-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One shared theme, many small websites. Each site is a config file plus Markdown pages.",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node dev.mjs",
+    "new": "node new-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

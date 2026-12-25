@@ -1,0 +1,56 @@
+{
+  "name": "Ember & Oat",
+  "domain": "emberandoat.example",
+  "tagline": "Neighbourhood coffee and bakery",
+  "description": "Ember & Oat is a neighbourhood cafe roasting its own coffee and baking fresh every morning on Larch Avenue.",
+  "theme": {
+    "primary": "#9a3412",
+    "accent": "#d6a24a",
+    "bg": "#fbf6ee",
+    "surface": "#fffdf8",
+    "text": "#2a1a10",
+    "headingFont": "serif",
+    "bodyFont": "sans",
+    "radius": "4px",
+    "hero": "soft"
+  },
+  "cta": { "label": "Order ahead", "href": "contact.html" },
+  "hero": {
+    "eyebrow": "Roasted on Larch Avenue",
+    "heading": "Good coffee, warm bread, no hurry.",
+    "text": "We roast twice a week and bake before sunrise. Come in for a cup, stay for the second one.",
+    "secondary": { "label": "See the menu", "href": "services.html" }
+  },
+  "highlights": [
+    { "value": "6:30am", "label": "doors open on weekdays" },
+    { "value": "Twice weekly", "label": "small-batch roasting" },
+    { "value": "Dogs welcome", "label": "on the front terrace" }
+  ],
+  "servicesHeading": "On the counter today",
+  "services": [
+    { "name": "House espresso", "text": "Our Ember blend: chocolate, toasted hazelnut and a little orange peel.", "price": "$3.50" },
+    { "name": "Oat flat white", "text": "A double shot with steamed oat milk. The drink we are named after.", "price": "$4.80" },
+    { "name": "Morning bun", "text": "Laminated dough rolled in cinnamon sugar. Usually gone by ten.", "price": "$4.20" },
+    { "name": "Filter of the week", "text": "A single-origin coffee brewed by the batch and changed every Monday.", "price": "$3.80" },
+    { "name": "Sourdough toastie", "text": "Aged cheddar and leek on our own loaf, pressed until the edges crisp.", "price": "$9.50" },
+    { "name": "Beans to take home", "text": "250g bags roasted this week and ground to order if you need it.", "price": "From $14" }
+  ],
+  "testimonial": {
+    "quote": "It is the only place where I will happily queue. The morning buns are worth setting an alarm for.",
+    "author": "Tomás, regular since day one"
+  },
+  "closing": {
+    "heading": "Catering for a meeting or a party?",
+    "text": "We do coffee flasks and pastry boxes for groups of ten or more with two days' notice."
+  },
+  "contact": {
+    "address": "38 Larch Avenue, Old Town",
+    "phone": "(555) 019-7741",
+    "email": "hello@emberandoat.example"
+  },
+  "hours": [
+    ["Mon to Fri", "6:30am to 4pm"],
+    ["Saturday", "7:30am to 4pm"],
+    ["Sunday", "8am to 2pm"]
+  ]
+}

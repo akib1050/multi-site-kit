@@ -1,0 +1,51 @@
+{
+  "name": "Your Business Name",
+  "domain": "yourdomain.example",
+  "tagline": "One line that says what you do",
+  "description": "One or two sentences for search engines and link previews.",
+  "theme": {
+    "primary": "#2f4b8f",
+    "accent": "#e0a030",
+    "bg": "#f7f8fa",
+    "surface": "#ffffff",
+    "text": "#161a22",
+    "headingFont": "sans",
+    "bodyFont": "sans",
+    "radius": "10px",
+    "hero": "soft"
+  },
+  "cta": { "label": "Get in touch", "href": "contact.html" },
+  "hero": {
+    "eyebrow": "Short label",
+    "heading": "The main promise of the business.",
+    "text": "One supporting sentence that explains who this is for.",
+    "secondary": { "label": "Our services", "href": "services.html" }
+  },
+  "highlights": [
+    { "value": "Fact one", "label": "short supporting detail" },
+    { "value": "Fact two", "label": "short supporting detail" },
+    { "value": "Fact three", "label": "short supporting detail" }
+  ],
+  "servicesHeading": "What we offer",
+  "services": [
+    { "name": "Service one", "text": "A sentence describing the service.", "price": "From $100" },
+    { "name": "Service two", "text": "A sentence describing the service." },
+    { "name": "Service three", "text": "A sentence describing the service." }
+  ],
+  "testimonial": {
+    "quote": "A short quote from a happy customer.",
+    "author": "Customer name"
+  },
+  "closing": {
+    "heading": "Ready to start?",
+    "text": "A sentence that invites the visitor to get in touch."
+  },
+  "contact": {
+    "address": "Street address, Town",
+    "phone": "(555) 010-0000",
+    "email": "hello@yourdomain.example"
+  },
+  "hours": [
+    ["Mon to Fri", "9am to 5pm"]
+  ]
+}

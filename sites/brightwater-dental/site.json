@@ -1,0 +1,57 @@
+{
+  "name": "Brightwater Dental",
+  "domain": "brightwaterdental.example",
+  "tagline": "Gentle family dentistry in Riverside",
+  "description": "Brightwater Dental offers check-ups, hygiene visits, whitening and emergency appointments for families in Riverside.",
+  "theme": {
+    "primary": "#0f766e",
+    "accent": "#f59e0b",
+    "bg": "#f7fbfa",
+    "surface": "#ffffff",
+    "text": "#10201f",
+    "headingFont": "rounded",
+    "bodyFont": "sans",
+    "radius": "16px",
+    "hero": "soft"
+  },
+  "cta": { "label": "Book a visit", "href": "contact.html" },
+  "hero": {
+    "eyebrow": "Now welcoming new patients",
+    "heading": "Dentistry that feels calm from the first hello.",
+    "text": "Unhurried appointments, clear prices and a team that explains every step before it happens.",
+    "secondary": { "label": "Our treatments", "href": "services.html" }
+  },
+  "highlights": [
+    { "value": "Same week", "label": "appointments for new patients" },
+    { "value": "Ages 2+", "label": "children's check-ups" },
+    { "value": "Evenings", "label": "open until 7pm on Thursdays" }
+  ],
+  "servicesHeading": "Everyday care, done properly",
+  "services": [
+    { "name": "Check-up and clean", "text": "A full examination, X-rays where needed, and a scale and polish in one visit.", "price": "From $95" },
+    { "name": "Children's dentistry", "text": "Short, friendly visits that help children feel comfortable in the chair.", "price": "From $60" },
+    { "name": "Teeth whitening", "text": "Custom trays made in the practice, with a take-home kit and a follow-up review.", "price": "From $280" },
+    { "name": "Fillings and repairs", "text": "Tooth-coloured fillings and bonding for chips, cracks and worn edges.", "price": "From $140" },
+    { "name": "Crowns and bridges", "text": "Long-lasting restorations colour-matched to your natural teeth.", "price": "From $850" },
+    { "name": "Emergency appointments", "text": "Call before 10am with pain, swelling or a broken tooth and we will see you that day.", "price": "From $110" }
+  ],
+  "testimonial": {
+    "quote": "I put off going for six years. They never made me feel bad about it, and now I actually keep my appointments.",
+    "author": "Maya R., patient since 2023"
+  },
+  "closing": {
+    "heading": "Due for a check-up?",
+    "text": "Send a message or call the front desk. Most new patients are seen within the week."
+  },
+  "contact": {
+    "address": "214 Mill Street, Riverside",
+    "phone": "(555) 014-2200",
+    "email": "hello@brightwaterdental.example"
+  },
+  "hours": [
+    ["Mon to Wed", "8:30am to 5pm"],
+    ["Thursday", "8:30am to 7pm"],
+    ["Friday", "8:30am to 4pm"],
+    ["Saturday", "9am to 1pm"]
+  ]
+}

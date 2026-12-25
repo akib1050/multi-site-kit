@@ -1,0 +1,55 @@
+{
+  "name": "Northfield Accounting",
+  "domain": "northfieldaccounting.example",
+  "tagline": "Bookkeeping and tax for small businesses",
+  "description": "Northfield Accounting handles bookkeeping, payroll and tax returns for sole traders and small companies at a fixed monthly fee.",
+  "theme": {
+    "primary": "#1e3a5f",
+    "accent": "#c9975b",
+    "bg": "#f6f7f9",
+    "surface": "#ffffff",
+    "text": "#141c26",
+    "headingFont": "serif",
+    "bodyFont": "sans",
+    "radius": "2px",
+    "hero": "bold"
+  },
+  "cta": { "label": "Book a free call", "href": "contact.html" },
+  "hero": {
+    "eyebrow": "Fixed fees. Plain answers.",
+    "heading": "Your books in order, every month.",
+    "text": "We keep the records, file the returns and tell you where the business stands, so tax season is just another week.",
+    "secondary": { "label": "What we do", "href": "services.html" }
+  },
+  "highlights": [
+    { "value": "140+", "label": "small businesses on our books" },
+    { "value": "1 day", "label": "typical reply time" },
+    { "value": "Fixed", "label": "monthly fee agreed up front" }
+  ],
+  "servicesHeading": "Services",
+  "services": [
+    { "name": "Monthly bookkeeping", "text": "Bank feeds reconciled, invoices matched and a one-page report by the tenth of each month.", "price": "From $220 per month" },
+    { "name": "Tax returns", "text": "Personal and company returns prepared, reviewed with you, and filed ahead of the deadline.", "price": "From $380" },
+    { "name": "Payroll", "text": "Payslips, filings and year-end forms for teams of one to fifty.", "price": "From $12 per employee" },
+    { "name": "Company setup", "text": "Registration, a chart of accounts and accounting software configured for a new business.", "price": "$450 fixed" },
+    { "name": "Catch-up bookkeeping", "text": "Behind by a few months, or a few years? We rebuild the records and bring filings up to date.", "price": "Quoted per project" },
+    { "name": "Quarterly review", "text": "An hour with your accountant to go through margins, cash flow and what to set aside for tax.", "price": "Included in monthly plans" }
+  ],
+  "testimonial": {
+    "quote": "They moved us off a shoebox of receipts in a month. For the first time I know what the business made last quarter.",
+    "author": "Dana Whitlock, owner of Whitlock Joinery"
+  },
+  "closing": {
+    "heading": "Start with a 20-minute call",
+    "text": "Tell us how the business runs today. We will tell you what it would cost and what we would change first."
+  },
+  "contact": {
+    "address": "Suite 3, 9 Exchange Row, Northfield",
+    "phone": "(555) 010-3388",
+    "email": "office@northfieldaccounting.example"
+  },
+  "hours": [
+    ["Mon to Thu", "9am to 5:30pm"],
+    ["Friday", "9am to 3pm"]
+  ]
+}
