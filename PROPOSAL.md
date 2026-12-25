@@ -12,9 +12,9 @@ I build small sites like these from one shared starter, which is how I keep seve
 
 Three demo sites built from the same starter, each with Home, Services, About and Contact pages:
 
-- Brightwater Dental (clinic): [link]
-- Ember & Oat (cafe): [link]
-- Northfield Accounting (professional services): [link]
+- Brightwater Dental (clinic): https://brightwater-dental-five.vercel.app
+- Ember & Oat (cafe): https://ember-oat-coffee.vercel.app
+- Northfield Accounting (professional services): https://northfield-accounting.vercel.app
 
 They are demo builds with made-up businesses, put together to show the approach. All three share one layout and one stylesheet. Only the colours, fonts and content differ. [Add any real client sites here.]
 
